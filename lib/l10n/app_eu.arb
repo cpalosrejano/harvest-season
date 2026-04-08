@@ -1,0 +1,16 @@
+{
+  "@@locale": "eu",
+  "appTitle": "Garai bakoitzeko uztak",
+  "searchHint": "Bilatu fruta edo barazkia...",
+  "fruits": "Fruta",
+  "vegetables": "Barazkia",
+  "allYear": "Urte osoan",
+  "noResults": "Ez da produkturik aurkitu",
+  "noResultsForSearch": "Ez dugu aurkitu {query}-(r)ekin bat datorren ezer.",
+  "noResultsForMonth": "Badirudi hilabete honetan ez dagoela garaiko produkturik.",
+  "errorFilteringByMonth": "Errore bat gertatu da produktuak hilabetez iragaztean.\nSakatu berriro saiatzeko.",
+  "errorFilteringByText": "Errore bat gertatu da produktuak testuz iragaztean.\nSakatu berriro saiatzeko.",
+  "errorSynchronizing": "Errore bat gertatu da datuak sinkronizatzean.\nSakatu berriro saiatzeko.",
+  "errorOccurred": "Errore bat gertatu da.",
+  "warningOfflineMode": "Lineaz kanpoko moduan zaude. Datuak ez daude eguneratuta egon daitezke."
+}

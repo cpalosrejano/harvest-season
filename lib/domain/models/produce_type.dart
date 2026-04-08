@@ -1,0 +1,4 @@
+enum ProduceType {
+  fruit,
+  vegetable,
+}

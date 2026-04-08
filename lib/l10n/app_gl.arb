@@ -1,0 +1,16 @@
+{
+  "@@locale": "gl",
+  "appTitle": "Colleita de tempada",
+  "searchHint": "Busca froita ou verdura...",
+  "fruits": "Froita",
+  "vegetables": "Verdura",
+  "allYear": "Todo o ano",
+  "noResults": "Non se atoparon produtos",
+  "noResultsForSearch": "Non atopamos nada que coincida con {query}.",
+  "noResultsForMonth": "Parece que non hai produtos de tempada para este mes.",
+  "errorFilteringByMonth": "Produciuse un erro ao filtrar os produtos por mes.\nPulsa para reintentar.",
+  "errorFilteringByText": "Produciuse un erro ao filtrar os produtos por texto.\nPulsa para reintentar.",
+  "errorSynchronizing": "Produciuse un erro ao sincronizar os datos.\nPulsa para reintentar.",
+  "errorOccurred": "Produciuse un erro.",
+  "warningOfflineMode": "Estás en modo fóra de liña. Os datos poden non estar actualizados."
+}

@@ -1,0 +1,27 @@
+{
+  "@@locale": "es",
+  "appTitle": "Cosecha de temporada",
+  "@appTitle": {
+    "description": "El nombre de la aplicación"
+  },
+  "searchHint": "Busca fruta o verdura...",
+  "fruits": "Fruta",
+  "vegetables": "Verdura",
+  "allYear": "Todo el año",
+  "noResults": "No se han encontrado productos",
+  "noResultsForSearch": "No hemos encontrado nada que coincida con {query}.",
+  "@noResultsForSearch": {
+    "description": "Mensaje cuando la búsqueda no devuelve resultados",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "noResultsForMonth": "Parece que no hay productos de temporada para este mes.",
+  "errorFilteringByMonth": "Error al filtrar los productos por mes.\nPulsa para reintentar.",
+  "errorFilteringByText": "Error al filtrar los productos por texto.\nPulsa para reintentar.",
+  "errorSynchronizing": "Error al sincronizar los datos con el servidor.\nPulsa para reintentar.",
+  "errorOccurred": "Ha ocurrido un error.",
+  "warningOfflineMode": "Estás en modo sin conexión. Los datos pueden no estar actualizados."
+}

@@ -1,0 +1,16 @@
+{
+  "@@locale": "ca",
+  "appTitle": "Collita de temporada",
+  "searchHint": "Cerca fruita o verdura...",
+  "fruits": "Fruita",
+  "vegetables": "Verdura",
+  "allYear": "Tot l'any",
+  "noResults": "No s'han trobat productes",
+  "noResultsForSearch": "No hem trobat res que coincideixi amb {query}.",
+  "noResultsForMonth": "Sembla que no hi ha productes de temporada per a aquest mes.",
+  "errorFilteringByMonth": "Error en filtrar els productes per mes.\nToca per tornar-ho a intentar.",
+  "errorFilteringByText": "Error en filtrar els productes per text.\nToca per tornar-ho a intentar.",
+  "errorSynchronizing": "Error en sincronitzar les dades amb el servidor.\nToca per tornar-ho a intentar.",
+  "errorOccurred": "S'ha produït un error.",
+  "warningOfflineMode": "Estàs en mode fora de línia. Les dades poden no estar actualitzades."
+}

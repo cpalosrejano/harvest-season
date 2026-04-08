@@ -1,0 +1,19 @@
+{
+  "@@locale": "en",
+  "appTitle": "Harvest season",
+  "@appTitle": {
+    "description": "Seasonal fruit and vegetable"
+  },
+  "searchHint": "Search fruit or vegetable...",
+  "fruits": "Fruit",
+  "vegetables": "Vegetable",
+  "allYear": "All year",
+  "noResults": "No products found",
+  "noResultsForSearch": "We couldn't find anything matching {query}.",
+  "noResultsForMonth": "It seems there are no seasonal products for this month.",
+  "errorFilteringByMonth": "An error occurred while filtering products by month.\nTap to retry.",
+  "errorFilteringByText": "An error occurred while filtering products by text.\nTap to retry.",
+  "errorSynchronizing": "An error occurred while synchronizing data.\nTap to retry.",
+  "errorOccurred": "An error occurred.",
+  "warningOfflineMode": "You are in offline mode. Data may not be up to date."
+}
